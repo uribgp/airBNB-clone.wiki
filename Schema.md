@@ -15,7 +15,7 @@ Listings:
 | type | string | not null |
 | max_occupancy | integer | not null |
 | location | string | not null |
-| booked | datetime | not null |
+| booked | datetime |  |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
@@ -25,3 +25,4 @@ Bookings:
 | id | integer | not null, primary key |
 | user_id | integer | not null|
 | listing_id | integer | not null |
+| Date | datetime | not null
