@@ -20,9 +20,6 @@ Homepage/WelcomePageComponent
 SessionFormComponent
 /signup
 
-SessionFormComponent
-/home
-
 DashboardComponent
 /user/:id
 
