@@ -25,4 +25,4 @@ Bookings:
 | id | integer | not null, primary key |
 | user_id | integer | not null|
 | listing_id | integer | not null |
-| Date | datetime | not null
+| booked | datetime | not null
