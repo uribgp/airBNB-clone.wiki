@@ -2,7 +2,7 @@
 
 ### I am not clever enough to come up with a unique theme, so I'll be copying airbnb as closely as possible.
 
-### [Heroku link:] (https://airbnb-clone-520.herokuapp.com/)
+### Heroku link: https://airbnb-clone-520.herokuapp.com/
 
 
 # airbnb clone Wiki
